@@ -37,11 +37,11 @@ Python, Django, Flask, HTML5, CSS3, JavaScript e o que mais der na telha...
 ## No que venho trabalhando:
 
 <div align="center">
-  <a href="https://github.com/HeMoreira/Brawl-Stars-Brawler-Picker">
-    <img width="400" alt="Brawler-Picker" src="https://github-stats-extended.vercel.app/api/pin?username=HeMoreira&repo=HeMoreira/Brawl-Stars-Brawler-Picker&description_lines_count=2&theme=transparent" />
+  <a href="https://github.com/HeMoreira/Meu-Portifolio-Online">
+    <img width="400" alt="Meu Portfólio Online" src="https://github-stats-extended.vercel.app/api/pin?username=HeMoreira&repo=HeMoreira/Meu-Portifolio-Online&description_lines_count=2&theme=transparent" />
   </a>
-  <a href="https://github.com/HeMoreira/Estuda-Test">
-    <img width="400" alt="Estuda-Test Stats" src="https://github-stats-extended.vercel.app/api/pin?username=HeMoreira&repo=HeMoreira/Estuda-Test&description_lines_count=2&theme=transparent" />
+  <a href="https://github.com/HeMoreira/UniEletronicsProjetoUninove">
+    <img width="400" alt="UniEletronicsProjetoUninove" src="https://github-stats-extended.vercel.app/api/pin?username=HeMoreira&repo=HeMoreira/UniEletronicsProjetoUninove&description_lines_count=2&theme=transparent" />
   </a>
 </div>
 
@@ -55,9 +55,9 @@ Python, Django, Flask, HTML5, CSS3, JavaScript e o que mais der na telha...
   <table>
     <tr>
       <td valign="top">
-        <p>Olá! Meu nome é <strong>Henrique Ferreira Moreira</strong> e tenho 18 anos. Sou um desenvolvedor curioso que começou pelo Minecraft em 2020, mas que hoje já desenvolveu <strong>websites completos</strong>, jogos simples para o console de <strong>Python/C#</strong>, entre outros. Hoje foco em minha carreira como <strong>desenvolvedor Backend</strong> com os frameworks <strong>Django e Flask</strong>, onde já sou capaz de desenvolver sites completos graças ao meu ensino <strong>técnico de informática</strong> e usando agentes de IA avançados para agilizar processos e desenvolver designs mais complexos (ainda mantendo a organização, claro).</p>
-        <p>Apesar de não ser o meu foco, tenho considerável conhecimento em <strong>design, HTML, CSS e JavaScript</strong>. Nada muito profundo, mas suficiente para desenvolver sites com a ajuda de LLMs enquanto ainda mantenho a compreensão de cada parte do projeto.</p>
-        <p>Compartilho cada uma de minhas descobertas e experimentos através de redes sociais como LinkedIn e GitHub, mas você também pode conversar comigo por mensagens no WhatsApp ou através do meu e-mail profissional: <strong>henriquefmoreira2@gmail.com</strong>.</p>
+        <p>Olá! Meu nome é <strong>Henrique Ferreira Moreira</strong> e tenho 18 anos. Sou um desenvolvedor curioso que começou pelo Minecraft em 2020, mas que hoje já desenvolveu <strong>websites completos</strong>, jogos simples para o console de <strong>Python/C#</strong>, entre outros. Hoje foco em minha carreira como <strong>desenvolvedor web</strong> com os frameworks <strong>Django e Flask</strong>, ferramentas como <strong>HTML5, CSS e Javascript</strong>, já sendo capaz de desenvolver sites completos graças ao meu ensino <strong>técnico de informática</strong> e usando modelos de inteligência artificial para agilizar processos e desenvolver designs mais complexos (ainda mantendo a organização, claro).</p>
+        <p>Tenho considerável conhecimento em <strong>Design de Interfaces; Conceitos de UI e UX; Prompt Engineering e uso de LLMs no fluxo de trabalho; Automações com LangGraph e fluxos multiagente; Versionamento de código e trabalho em equipe com Git/Github; Conhecimento em linguagens de programação como Python e C#; Aplicações de uso variado (Excel, Word, Powerpoint, Canva, etc.)</strong> e muito mais!</p>
+        <p>Compartilho cada um de meus projetos e aprendizados através de redes sociais como LinkedIn e GitHub, mas você também pode conversar comigo por mensagens no WhatsApp ou através do meu e-mail profissional: <strong>henriquefmoreira2@gmail.com</strong>.</p>
         <p>Estou sempre disposto a aprender algo novo e me adapto rapidamente aos desafios que surgem no meio do caminho! :)</p>
       </td>
       <td valign="top" align="center">
